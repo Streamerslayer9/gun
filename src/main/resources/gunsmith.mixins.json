@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.gunsmith.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftMixin", "GuiMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
