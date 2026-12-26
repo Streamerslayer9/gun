@@ -1,0 +1,22 @@
+{
+ "parent": "gunsmith:item/ranger_ar",
+ "display": {
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    -8.96,
+    5.7,
+    -3
+   ],
+   "scale": [
+    0.75,
+    0.75,
+    0.75
+   ]
+  }
+ }
+}
