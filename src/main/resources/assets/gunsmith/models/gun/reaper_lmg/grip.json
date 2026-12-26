@@ -1,0 +1,15 @@
+{
+ "textures": {
+  "metal": "gunsmith:item/mat_metal",
+  "dark": "gunsmith:item/mat_dark",
+  "steel": "gunsmith:item/mat_steel",
+  "wood": "gunsmith:item/mat_wood",
+  "tan": "gunsmith:item/mat_tan",
+  "olive": "gunsmith:item/mat_olive",
+  "red": "gunsmith:item/mat_red",
+  "brass": "gunsmith:item/mat_brass",
+  "lens": "gunsmith:item/mat_lens",
+  "particle": "gunsmith:item/mat_metal"
+ },
+ "elements": []
+}
